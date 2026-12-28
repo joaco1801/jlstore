@@ -1,0 +1,7 @@
+# Plantilla de videos
+
+1. `tts.py`: genera la voz y los tiempos de cada palabra (`words.json`).
+2. `prep.py`: prepara las fotos y mezcla voz, música y efectos (espera las fotos al lado y la carpeta `proj/public/`).
+3. `src/index.tsx`: animación en Remotion, 1080x1920 a 30 cuadros. Usa `src/meta.json`.
+
+Los paquetes de Remotion están en `/opt/video-tools/remotion`. Render: `npx remotion render <bundle> reel salida.mp4`.
