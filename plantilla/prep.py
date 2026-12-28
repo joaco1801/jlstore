@@ -1,10 +1,10 @@
 import json,subprocess,numpy as np,wave
 from PIL import Image,ImageFilter
 SR=48000; P='proj/public/'
-for f in('a04','p05','h06'):
+for f in('rosa','lila','celeste','trio'):
     i=Image.open(f+'.png').convert('RGBA'); a=i.split()[3].point(lambda v:0 if v<40 else v); i.putalpha(a); i.crop(a.getbbox()).save(P+f+'.png')
-Image.open('h04.jpg').save(P+'h04.jpg',quality=93); Image.open('logo.png').save(P+'logo.png')
-W=json.load(open('words.json')); firstq=[6,3,3,3,1,4]; tail=[.25,.3,.3,.3,.35,2.6]
+Image.open('logo.png').save(P+'logo.png')
+W=json.load(open('words.json')); firstq=[5,3,3,3,2,3]; tail=[.3,.85,.85,.95,.7,2.6]
 v=[];meta=[];off=0
 for i,w in enumerate(W):
     x=np.frombuffer(subprocess.check_output(['ffmpeg','-v','0','-i',f'{i}.mp3','-f','f32le','-ac','1','-ar',str(SR),'-']),np.float32)
@@ -50,11 +50,12 @@ F=np.zeros(N+SR)
 def whoosh(d=.45):
     n=int(d*SR); x=rng.normal(size=n); X=np.fft.rfft(x); fr=np.fft.rfftfreq(n,1/SR); x=np.fft.irfft(X*np.exp(-((fr-1500)/1500)**2),n); return x/np.abs(x).max()*np.sin(np.pi*np.linspace(0,1,n))**2
 def pop(f=620): u=np.arange(int(.12*SR))/SR; return np.sin(2*np.pi*(f*u+f*2*u*u))*np.exp(-u*34)
-pr=[None,8,9,7,6,None]; rv=[None,3,3,3,1,None]
+pr=[None,None,None,None,7,None]; rv=[None,3,3,3,2,None]
 for i,m in enumerate(meta):
     if i: put(F,whoosh(),m['start']-.22,.16)
-    if pr[i]: put(F,pop(),m['start']+m['words'][pr[i]][1],.20); put(F,whoosh(.25),m['start']+m['words'][rv[i]][1]-.1,.09)
-L=meta[5]; e=L['start']+L['words'][8][1]
+    if pr[i]: put(F,pop(),m['start']+m['words'][pr[i]][1],.20)
+    if rv[i]: put(F,whoosh(.25),m['start']+m['words'][rv[i]][1]-.1,.09)
+L=meta[5]; e=L['start']+L['words'][7][1]
 for k,mm in enumerate((72,76,79,84)): put(F,tone(nf(mm),1.2,'pl'),e+k*.07,.09)
 mix=np.stack([voice+M+F[:N]]*2,1); 
 w=wave.open(P+'mix.wav','wb'); w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR); w.writeframes((np.clip(mix,-1,1)*32000).astype('<i2').tobytes()); w.close()
