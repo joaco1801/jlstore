@@ -5,3 +5,9 @@
 3. `src/index.tsx`: animación en Remotion, 1080x1920 a 30 cuadros. Usa `src/meta.json`.
 
 Los paquetes de Remotion están en `/opt/video-tools/remotion`. Render: `npx remotion render <bundle> reel salida.mp4`.
+
+## Cómo habla la voz
+
+- En primera persona, como si el dueño vendiera el producto: "Te vendo...", "Escribime", "Pedímelo".
+- Los precios siempre terminan en "pesos": "cuarenta y nueve mil novecientos noventa pesos".
+- Todos los videos dicen "seguime" en la voz y en el botón.

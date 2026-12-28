@@ -1,7 +1,7 @@
 import certifi,os,asyncio,json,subprocess
 certifi.where=lambda:'/root/.ccr/ca-bundle.crt'
 import edge_tts
-L=["¡Reingreso de Victoria's Secret originales! Con nuevas fragancias.","¿Sos tim rosa? Pure Seduction.","¿Sos tim lila? Love Spell.","¿Sos tim celeste? Rush.","¿Cuánto salen? Los originales de doscientos cincuenta: cuarenta mil cada uno.","¿Qué color sos? Comentá, y seguinos en JL Store."]
+L=["¡Reingreso de Victoria's Secret originales! Con nuevas fragancias.","¿Sos tim rosa? Pure Seduction.","¿Sos tim lila? Love Spell.","¿Sos tim celeste? Rush.","¿Cuánto salen? Te vendo cada original a cuarenta mil pesos.","¿Qué color sos? Comentame, y seguime en JL Store."]
 async def one(i,t):
     c=edge_tts.Communicate(t,'es-AR-ElenaNeural',rate='+12%',pitch='+12Hz',boundary='WordBoundary',proxy=os.environ.get('HTTPS_PROXY')); W=[]
     with open(f'{i}.mp3','wb') as f:
