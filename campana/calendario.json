@@ -33,8 +33,8 @@
   "fecha": "2026-12-30",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "alisador",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/alisador.jpg"
+   "clave": "perfumero",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/perfumero.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -47,7 +47,7 @@
   "manana": {
    "tipo": "HISTORIA",
    "clave": "12-30-manana",
-   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/12-30-manana.mp4"
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/12-30-manana-v2.mp4"
   },
   "noche": {
    "tipo": "HISTORIA",
@@ -59,8 +59,8 @@
   "fecha": "2026-12-31",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "ecopower",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/ecopower.jpg"
+   "clave": "salvo",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/salvo.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -85,8 +85,8 @@
   "fecha": "2027-01-01",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "medias-nike",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/medias-nike.jpg"
+   "clave": "repasador",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/repasador.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -104,7 +104,7 @@
   "noche": {
    "tipo": "HISTORIA",
    "clave": "01-01-noche",
-   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-01-noche.mp4"
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-01-noche-v2.mp4"
   }
  },
  {
@@ -132,7 +132,7 @@
   "manana": {
    "tipo": "HISTORIA",
    "clave": "01-02-manana",
-   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-02-manana.mp4"
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-02-manana-v2.mp4"
   },
   "noche": {
    "tipo": "HISTORIA",
@@ -144,8 +144,8 @@
   "fecha": "2027-01-03",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "smartwatch",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/smartwatch.jpg"
+   "clave": "v12",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/v12.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -158,7 +158,7 @@
   "manana": {
    "tipo": "HISTORIA",
    "clave": "01-03-manana",
-   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-03-manana.mp4"
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-03-manana-v2.mp4"
   },
   "noche": {
    "tipo": "HISTORIA",
@@ -170,8 +170,8 @@
   "fecha": "2027-01-04",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "masajeadora",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/masajeadora.jpg"
+   "clave": "hawas",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/hawas.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -184,20 +184,20 @@
   "manana": {
    "tipo": "HISTORIA",
    "clave": "01-04-manana",
-   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-04-manana.mp4"
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-04-manana-v2.mp4"
   },
   "noche": {
    "tipo": "HISTORIA",
    "clave": "01-04-noche",
-   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-04-noche.mp4"
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-04-noche-v2.mp4"
   }
  },
  {
   "fecha": "2027-01-05",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "esfera",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/esfera.jpg"
+   "clave": "espejo",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/espejo.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -210,7 +210,7 @@
   "manana": {
    "tipo": "HISTORIA",
    "clave": "01-05-manana",
-   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-05-manana.mp4"
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-05-manana-v2.mp4"
   },
   "noche": {
    "tipo": "HISTORIA",
@@ -222,8 +222,8 @@
   "fecha": "2027-01-06",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "wave-buds-2",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/wave-buds-2.jpg"
+   "clave": "burlete",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/burlete.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -248,8 +248,8 @@
   "fecha": "2027-01-07",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "victoria-5",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/victoria-5.jpg"
+   "clave": "love-spell",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/love-spell.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -267,15 +267,15 @@
   "noche": {
    "tipo": "HISTORIA",
    "clave": "01-07-noche",
-   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-07-noche.mp4"
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-07-noche-v2.mp4"
   }
  },
  {
   "fecha": "2027-01-08",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "balanza",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/balanza.jpg"
+   "clave": "toalla-city",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/toalla-city.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -300,8 +300,8 @@
   "fecha": "2027-01-09",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "airbuds12",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/airbuds12.jpg"
+   "clave": "yara",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/yara.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -314,7 +314,7 @@
   "manana": {
    "tipo": "HISTORIA",
    "clave": "01-09-manana",
-   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-09-manana.mp4"
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-09-manana-v2.mp4"
   },
   "noche": {
    "tipo": "HISTORIA",
@@ -326,8 +326,8 @@
   "fecha": "2027-01-10",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "galaxy-buds-core",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/galaxy-buds-core.jpg"
+   "clave": "toallon",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/toallon.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -352,8 +352,8 @@
   "fecha": "2027-01-11",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "airbuds9",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/airbuds9.jpg"
+   "clave": "toalla-clover",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/toalla-clover.jpg"
   },
   "tarde": {
    "tipo": "REEL",
@@ -378,14 +378,14 @@
   "fecha": "2027-01-12",
   "mediodia": {
    "tipo": "HISTORIA",
-   "clave": "perfumes-arabes",
-   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/perfumes-arabes.jpg"
+   "clave": "odyssey",
+   "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/odyssey.jpg"
   },
   "tarde": null,
   "manana": {
    "tipo": "HISTORIA",
    "clave": "01-12-manana",
-   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-12-manana.mp4"
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-12-manana-v2.mp4"
   },
   "noche": {
    "tipo": "HISTORIA",
