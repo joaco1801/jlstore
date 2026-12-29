@@ -19,7 +19,14 @@
    "clave": "ecopower",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/ecopower-v2.mp4",
    "texto": "¿Te quedás sin batería en plena salida? 🔋\n\nCargador portátil Ecopower de 12.000 mAh, con cables incluidos y linterna: $32.000.\n\n¿Con cuánta batería estás ahora? Contame 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #cargadorportatil #powerbank",
-   "portada_ms": 9033
+   "portada_ms": 9033,
+   "historia": true
+  },
+  "manana": null,
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "12-29-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/12-29-noche.mp4"
   }
  },
  {
@@ -34,7 +41,18 @@
    "clave": "vs-reingreso",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/vs-reingreso-v2.mp4",
    "portada_ms": 1700,
-   "texto": "¡Reingreso de Victoria's Secret originales! 💜\nCon nuevas fragancias, 250 ml, $40.000 cada una:\n\n🩷 Pure Seduction\n💜 Love Spell\n🩵 Rush\n\n¿Qué color sos? Comentame 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #victoriassecret #bodysplash"
+   "texto": "¡Reingreso de Victoria's Secret originales! 💜\nCon nuevas fragancias, 250 ml, $40.000 cada una:\n\n🩷 Pure Seduction\n💜 Love Spell\n🩵 Rush\n\n¿Qué color sos? Comentame 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #victoriassecret #bodysplash",
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "12-30-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/12-30-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "12-30-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/12-30-noche.mp4"
   }
  },
  {
@@ -49,7 +67,18 @@
    "clave": "airbuds12",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/airbuds12-v2.mp4",
    "texto": "Auriculares con pantalla en el estuche 👀\n\nBlackview AirBuds 12: $49.990.\n\n¿Los conocías? 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #auriculares #blackview",
-   "portada_ms": 8133
+   "portada_ms": 8133,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "12-31-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/12-31-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "12-31-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/12-31-noche.mp4"
   }
  },
  {
@@ -64,7 +93,18 @@
    "clave": "medias-nike",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/medias-nike-v2.mp4",
    "texto": "¿A vos también te desaparecen las medias? 🧦\n\nPack x3 Nike Everyday originales, un par blanco, uno gris y uno negro: $20.000 los tres.\n\nEtiquetá al que siempre anda con una distinta 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #medias #nike",
-   "portada_ms": 7000
+   "portada_ms": 7000,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-01-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-01-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-01-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-01-noche.mp4"
   }
  },
  {
@@ -86,7 +126,18 @@
    "clave": "smartwatch",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/smartwatch-v2.mp4",
    "texto": "¿Un reloj o siete? ⌚\n\nSmartwatch con 7 mallas para cambiar todos los días: $41.000.\n\n¿Qué color usarías primero? 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #smartwatch #regalosrosario",
-   "portada_ms": 8433
+   "portada_ms": 8433,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-02-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-02-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-02-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-02-noche.mp4"
   }
  },
  {
@@ -101,7 +152,18 @@
    "clave": "alisador",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/alisador-v2.mp4",
    "texto": "Peinás y alisás a la vez 💁‍♀️\n\nCepillo alisador eléctrico BUARN, con temperatura regulable: $28.000.\n\n¿Lacio o con ondas? 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #cepilloalisador #pelolacio",
-   "portada_ms": 8766
+   "portada_ms": 8766,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-03-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-03-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-03-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-03-noche.mp4"
   }
  },
  {
@@ -116,7 +178,18 @@
    "clave": "esfera",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/esfera-v2.mp4",
    "texto": "Un regalo distinto para Reyes ✨\n\nEsfera de cristal con detalle 3D adentro: $35.990.\n\n¿A quién se la regalarías? 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #regalosrosario #deco",
-   "portada_ms": 8200
+   "portada_ms": 8200,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-04-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-04-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-04-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-04-noche.mp4"
   }
  },
  {
@@ -131,7 +204,18 @@
    "clave": "wave-buds-2",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/wave-buds-2-v2.mp4",
    "texto": "¿Querés apagar el ruido? 🎧\n\nJBL Wave Buds 2 con cancelación de ruido: $89.500.\n\n¿Dónde los usarías más: bondi, gym o laburo? 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #jbl #auriculares",
-   "portada_ms": 8366
+   "portada_ms": 8366,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-05-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-05-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-05-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-05-noche.mp4"
   }
  },
  {
@@ -146,7 +230,18 @@
    "clave": "victoria-5",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/victoria-5-v2.mp4",
    "texto": "¿Cuál es tu fragancia? 💕\n\nBody splash Victoria's Secret originales, 250 ml, $40.000 cada una:\n• Love Spell Bliss\n• Romantic\n• Midnight Bloom\n• Cashmere Fleur\n• Cherry Milkshake\n\nComentame tu favorita 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #victoriassecret #bodysplash",
-   "portada_ms": 9766
+   "portada_ms": 9766,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-06-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-06-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-06-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-06-noche.mp4"
   }
  },
  {
@@ -161,7 +256,18 @@
    "clave": "masajeadora",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/masajeadora-v2.mp4",
    "texto": "¿Piernas duras después de entrenar? 💪\n\nPistola masajeadora con 4 cabezales y 6 velocidades: $29.000.\n\nEtiquetá a tu compa de gym 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #gymrosario #entrenamiento",
-   "portada_ms": 8700
+   "portada_ms": 8700,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-07-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-07-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-07-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-07-noche.mp4"
   }
  },
  {
@@ -176,7 +282,18 @@
    "clave": "balanza",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/balanza-v2.mp4",
    "texto": "¿Arrancás el año entrenando? 📲\n\nBalanza digital con app para el celular, hasta 180 kg: $33.000.\n\n¿Cuál es tu meta para 2027? 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #gymrosario #añonuevo",
-   "portada_ms": 9000
+   "portada_ms": 9000,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-08-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-08-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-08-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-08-noche.mp4"
   }
  },
  {
@@ -191,7 +308,18 @@
    "clave": "galaxy-buds-core",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/galaxy-buds-core-v2.mp4",
    "texto": "¿Tu próximo par de auriculares? 🎶\n\nSamsung Galaxy Buds Core: $96.900.\n\n¿Qué escuchás primero? 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #samsung #auriculares",
-   "portada_ms": 8600
+   "portada_ms": 8600,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-09-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-09-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-09-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-09-noche.mp4"
   }
  },
  {
@@ -206,7 +334,18 @@
    "clave": "airbuds9",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/airbuds9-v2.mp4",
    "texto": "La carga del estuche, siempre a la vista 🔋\n\nBlackview AirBuds 9: $44.990.\n\n¿Los elegís o te quedás con los de cable? 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #auriculares #blackview",
-   "portada_ms": 8466
+   "portada_ms": 8466,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-10-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-10-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-10-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-10-noche.mp4"
   }
  },
  {
@@ -221,7 +360,18 @@
    "clave": "perfumes-arabes",
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/perfumes-arabes-v2.mp4",
    "texto": "¿Cuál va con vos? 🌙\n\nPerfumes árabes de 100 ml:\n• Salvo\n• Hawas for Him\n• Yara\n• Odyssey Homme\n\nPrecio por privado. Comentame tu favorito 👇\n\n📍 Rosario · Pedidos por privado o WhatsApp: 341-559-6064\n💙 Seguime para ver lo que voy sumando\n\n#rosario #rosarioemprende #perfumesarabes #perfumes",
-   "portada_ms": 7500
+   "portada_ms": 7500,
+   "historia": true
+  },
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-11-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-11-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-11-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-11-noche.mp4"
   }
  },
  {
@@ -231,6 +381,16 @@
    "clave": "perfumes-arabes",
    "imagen": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/perfumes-arabes.jpg"
   },
-  "tarde": null
+  "tarde": null,
+  "manana": {
+   "tipo": "HISTORIA",
+   "clave": "01-12-manana",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-12-manana.mp4"
+  },
+  "noche": {
+   "tipo": "HISTORIA",
+   "clave": "01-12-noche",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/01-12-noche.mp4"
+  }
  }
 ]

@@ -11,3 +11,7 @@ Los paquetes de Remotion están en `/opt/video-tools/remotion`. Render: `npx rem
 - En primera persona, como si el dueño vendiera el producto: "Te vendo...", "Escribime", "Pedímelo".
 - Los precios siempre terminan en "pesos": "cuarenta y nueve mil novecientos noventa pesos".
 - Todos los videos dicen "seguime" en la voz y en el botón.
+
+## Historias animadas
+
+`campana/hist.py` tiene la lista de historias (votación, adivinanza, idea de regalo, pasos, lista con precios y saludo) y arma la música. Cada una es la composición `s-<fecha>-<turno>`, de 8 segundos.
