@@ -15,3 +15,7 @@ Los paquetes de Remotion están en `/opt/video-tools/remotion`. Render: `npx rem
 ## Historias animadas
 
 `campana/hist.py` tiene la lista de historias (votación, adivinanza, idea de regalo, pasos, lista con precios y saludo) y arma la música. Cada una es la composición `s-<fecha>-<turno>`, de 8 segundos.
+
+## Comienzo de los reels
+
+`campana/skits.py` tiene el comienzo de cada reel: un chat, notificaciones, una llamada o la batería en 1%. Muestra una situación graciosa en los primeros 3 segundos y recién después aparece el producto. No volver a las siluetas negras con pregunta: el 86% se iba enseguida.

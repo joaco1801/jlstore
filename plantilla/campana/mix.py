@@ -57,16 +57,18 @@ def one(a):
     def whoosh(d):
         n=int(d*SR); X=np.fft.rfft(rng.normal(size=n)); fr=np.fft.rfftfreq(n,1/SR); x=np.fft.irfft(X*np.exp(-((fr-1500)/1500)**2),n); return x/np.abs(x).max()*np.sin(np.pi*np.linspace(0,1,n))**2
     def pop(f): u=np.arange(int(.12*SR))/SR; return np.sin(2*np.pi*(f*u+f*2*u*u))*np.exp(-u*34)
+    d0=T[0]['d']; ms=it['sk'].get('m') or [1,1,1]; at=[0]+[round((d0-14)*q/len(ms)) for q in range(1,len(ms))]; it['sk']['at']=at
+    for q in at: put(F,pop(700 if q%2 else 620),q/30+.02,.3)
     for s in T[1:]: put(F,whoosh(.42),s['s']/30-.2,.15)
     for q,m in enumerate(T[2]['m']): put(F,pop(520+90*q),(T[2]['s']+m)/30,.15)
     put(F,tone(nf(88),.7,'bell'),T[3]['s']/30+.05,.12); put(F,tone(nf(93),.8,'bell'),T[3]['s']/30+.13,.12)
     for k,mm in enumerate((72,76,79,84)): put(F,tone(nf(mm),1.2,'pl'),T[4]['s']/30+.1+k*.07,.08)
     x=np.clip(voice+M+F[:N],-1,1); w=wave.open(PUB+it['k']+'.wav','wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((x*32000).astype('<i2').tobytes()); w.close()
     sp=lv>.03; db=lambda x:round(float(20*np.log10(np.sqrt((x**2).mean())+1e-9)),1)
-    return it['k'],T,round(off,1),db(voice[sp])-db(M[sp])
+    return it['k'],T+[at],round(off,1),db(voice[sp])-db(M[sp])
 if __name__=='__main__':
     dim=assets(); out=[]
     with ProcessPoolExecutor(4) as ex: R=list(ex.map(one,enumerate(I)))
     for it,(k,T,d,g) in zip(I,R):
-        print(k,d,'voz-musica dB',round(g,1)); q={a:it[a] for a in('k','n','s','p','c','f','col','st','hk','ft')}; q['T']=T; out.append(q)
+        print(k,d,'voz-musica dB',round(g,1)); q={a:it[a] for a in('k','n','s','p','c','f','col','st','hk','ft')}; q['T']=T[:5]; q['sk']={**it['sk'],'at':T[5]}; out.append(q)
     json.dump({'items':out,'dim':dim},open('proj/src/data.json','w'),ensure_ascii=False)
