@@ -86,9 +86,12 @@
    "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/12-31-manana.mp4"
   },
   "noche": {
-   "tipo": "HISTORIA",
-   "clave": "12-31-noche",
-   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/historias/12-31-noche.mp4"
+   "tipo": "REEL",
+   "clave": "feliz-2027",
+   "video": "https://raw.githubusercontent.com/joaco1801/jlstore/main/campana/reels/feliz-2027-v3.mp4",
+   "texto": "¡Feliz Año Nuevo 2027! 🎆\n\nQue este nuevo año llegue lleno de salud, felicidad, oportunidades, nuevos comienzos y momentos inolvidables.\n\n¡Mis mejores deseos para todos! 💙\n\n¿Qué le pedís al 2027? 👇\n\n#feliz2027 #añonuevo #rosario #rosarioemprende",
+   "portada_ms": 11600,
+   "historia": true
   },
   "tiktok": {
    "clave": "mi-jefe",
