@@ -36,7 +36,7 @@ for vn in V:
     put(F,wh(.5),drop-.45,.2); u=np.arange(int(.9*SR))/SR; put(F,np.sin(2*np.pi*(42*u+6*(1-np.exp(-u*9))))*np.exp(-u*5),drop,.5)
     for s in (T[2],T[4],T[5]): put(F,wh(.36),s['s']/30-.17,.15)
     for q in (1,2,4): put(F,wh(.22,2600),(T[3]['s']+T[3]['w'][q])/30-.12,.12)
-    for q in (0,1,3): put(F,tone(nf(88),.6,'bell'),(T[4]['s']+T[4]['w'][q])/30+.05,.10)
+    for q in (0,1,2,3,5,6,7,8,9): put(F,tone(nf(88),.5,'bell'),(T[4]['s']+T[4]['w'][q])/30+.05,.07); put(F,wh(.2,2600),(T[4]['s']+T[4]['w'][q])/30-.12,.08)
     for q in (8,): 
         for k,m in enumerate((76,81,88)): put(F,tone(nf(m),.6,'pl'),(T[5]['s']+T[5]['w'][q])/30+k*.05,.12)
     for k,m in enumerate((72,76,79,84)): put(F,tone(nf(m),1.4,'pl'),(T[5]['s']+T[5]['w'][12])/30+k*.07,.10)

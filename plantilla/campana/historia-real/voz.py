@@ -1,7 +1,7 @@
 import certifi,os,asyncio,json
 certifi.where=lambda:'/root/.ccr/ca-bundle.crt'
 import edge_tts
-L=['Mi jefe me llama a las once de la noche.','Mi jefe, soy yo.','Arranqué en agosto, de cero, acá en Rosario.','Compro, filmo, armo, y entrego.','Perfumes, auriculares, y regalos.','Si bancás a los que arrancan de cero, dale me gusta, y seguime.']
+L=['Mi jefe me llama a las once de la noche.','Mi jefe, soy yo.','Arranqué en agosto, de cero, acá en Rosario.','Compro, filmo, armo, y entrego.','Perfumes, auriculares, relojes, cargadores portátiles, medias, alisadores, balanzas, masajeadoras, y mucho más.','Si bancás a los que arrancan de cero, dale me gusta, y seguime.']
 async def one(vn,n,rate,p,i,t):
     b=b'';W=[]
     async for ch in edge_tts.Communicate(t,n,rate=rate,pitch=p,boundary='WordBoundary',proxy=os.environ.get('HTTPS_PROXY')).stream():
